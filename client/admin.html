@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>纸间 · 管理后台</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="payments.css?v=20261220-free3">
+  <script type="module" src="admin.mjs?v=20261220-free3"></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <a href="./">← 回到手写工作台</a>
+    <h1>纸间 · 用户与建议管理后台</h1>
+    <p>查看已注册用户总数与每个用户的账号（密码经单向不可逆加密，不可查看），支持封禁/解封、强制下线与永久注销，并管理站内建议箱。本站已取消所有付款、充值、套餐和自动收款功能。</p>
+    <p id="adminStatus" role="status">正在检查管理权限…</p>
+    <a id="adminRetry" href="/admin" class="text-button">重新检查</a>
+    <noscript><p>管理后台需要启用 JavaScript 才能登录和查询账户。</p></noscript>
+    <form id="adminLogin" class="admin-login" method="post">
+      <h2>管理员登录</h2>
+      <label>用户名<input id="adminUsername" autocomplete="username" required></label>
+      <label>密码<input id="adminPassword" type="password" autocomplete="current-password" required></label>
+      <button id="adminAccountSubmit" class="button primary">登录管理后台</button>
+    </form>
+    <a id="adminSignin" class="button secondary admin-signin" target="_top" href="/signin-with-chatgpt?return_to=%2Fadmin" hidden>使用网站所有者账号登录</a>
+    <section id="adminWorkspace" hidden>
+      <div class="admin-toolbar"><span>当前权限：<strong id="adminRole"></strong></span><div><button id="adminRefresh" class="button secondary">刷新</button><button id="adminLogout" class="text-button" hidden>退出管理员账号</button></div></div>
+      <h2>账户概览</h2>
+      <div id="adminOverview" class="admin-overview"></div>
+      <section class="admin-section">
+        <div class="admin-section-heading"><div><h2>用户列表与账号管理</h2><p>查看所有注册账号（密码单向加密不可见）、封禁/解封、强制下线及注销删除账号。账号只用于免费 AI 识别、建议记录和管理员功能，不需要设置使用次数或余额。</p></div><button id="adminRefreshUsers" class="button secondary">刷新用户</button></div>
+        <div class="admin-filter-pills" id="adminFilterPills" style="margin:10px 0">
+          <button type="button" class="admin-filter-pill selected" data-admin-filter="all">全部账户</button>
+          <button type="button" class="admin-filter-pill" data-admin-filter="registered">仅已注册用户</button>
+          <button type="button" class="admin-filter-pill" data-admin-filter="banned">已封禁用户</button>
+        </div>
+        <form id="adminSearchForm" class="admin-search"><input id="adminSearch" placeholder="按用户账号或编号搜索" aria-label="按用户名或账户编号搜索"><button class="button secondary">搜索</button></form>
+        <div class="admin-table-scroll"><table id="adminUsers" class="admin-users"><thead><tr><th>账户（密码加密不可见）</th><th>注册时间</th><th>使用情况</th><th>管控（封禁 / 下线 / 注销）</th></tr></thead><tbody></tbody></table></div>
+        <div class="admin-pagination"><span id="adminPageInfo"></span><div><button id="adminPrev" class="button secondary" disabled>上一页</button><button id="adminNext" class="button secondary" disabled>下一页</button></div></div>
+      </section>
+      <section class="admin-section" id="suggestionsSection">
+        <div class="admin-section-heading"><div><h2>建议箱</h2><p>用户在网站左上角「建议箱」提交的建议与联系方式，仅管理员可见。</p></div><button id="adminRefreshSuggestions" class="button secondary">刷新建议</button></div>
+        <div id="adminSuggestions"></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

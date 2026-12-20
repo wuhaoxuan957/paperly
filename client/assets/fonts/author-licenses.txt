@@ -1,0 +1,41 @@
+纸间内置字体：作者声明与来源记录
+核对日期：2026-11-16
+
+以下字体使用作者声明方式发布，不标记为 SIL OFL。
+字体版权归原作者。本站提供笔迹渲染，不出售字体文件。
+
+栗壳坚坚体 / LikeJianJianTi，栗壳字库 / SuJian
+作者发布声明：免费商用。
+作者原站：https://oneleekr.com/archives/passage1
+发布记录：https://www.maoken.com/freefonts/24987.html
+Webfont 分包来源：https://fontsapi.zeoseven.com/490/main/result.css
+
+平方洒脱体 / PingFangSaTuoTi，平方造字
+作者声明：企业、个人可免费商用。
+发布记录：https://www.maoken.com/freefonts/21988.html
+作者主页：https://www.zcool.com.cn/u/19439017
+Webfont 分包来源：https://fontsapi.zeoseven.com/509/main/result.css
+
+王强手写体 / WQSXT-46231，王强（pigtruman）
+作者声明：可用于任何用途。
+作者作品：https://www.zcool.com.cn/work/ZMzQ2NDU4MzY=.html
+发布记录：https://www.maoken.com/freefonts/592.html
+Webfont 分包来源：https://fontsapi.zeoseven.com/258/main/result.css
+
+新叶念体，新叶传媒，书写作者李雨
+作者发布：https://mp.weixin.qq.com/s/PSmL5_9spCv1ZwntvKgmFQ
+发布记录：https://www.100font.com/thread-100.htm
+原文件镜像：https://github.com/HaujetZhao/QuickHand/blob/master/src/fonts/新叶念体.otf
+
+寒蝉手拙体 / ChillZhuo，寒蝉字型
+作者声明：免费授权全社会使用（包括商用）；分享标注作者为寒蝉字型。
+官方仓库：https://github.com/Warren2060/ChillShouZhuo
+版本：ChillZhuo v2.500
+
+分包 Webfont 原文件及 CSS 保留源服务的版权记录。
+TTF/OTF 转为 WOFF 只进行容器压缩，不改变字形、字宽或名称。
+
+喜脉喜欢体 / FontQu Smile，字制区（探火）
+作者声明允许嵌入系统、软件、App，禁止修改、制作衍生版本及单独售卖字体。本站保留未经修改的 TTF 文件。
+来源：https://www.maoken.com/freefonts/22002.html
+文件镜像：@fontpkg/font-qu-smile@1.0.0（npm）

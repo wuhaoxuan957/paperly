@@ -1,0 +1,28 @@
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+*.dpapi
+*.pem
+*.key
+
+# 数据与运行时产物
+data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+node_modules/
+runtime/
+work/
+release-manifest.json
+*.log
+
+# 模型权重（体积超过 GitHub 单文件限制，按 README 获取）
+client/assets/formula-ocr-m/model.onnx
+client/assets/formula-ocr-m/*.download
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

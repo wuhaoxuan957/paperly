@@ -1,0 +1,7 @@
+# 示例：让 Caddy 自动申请 HTTPS 证书，并把请求转发到本机 Node 服务。
+# 把 your-domain.example 换成你的域名；在 .env 中让 PAPERLY_PUBLIC_ORIGIN 与此处一致。
+
+your-domain.example {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:3000
+}

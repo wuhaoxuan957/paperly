@@ -1,0 +1,19 @@
+{
+  "models": [
+    {
+      "file": "layout.onnx",
+      "source": "https://github.com/GreatV/oar-ocr/releases/download/v0.3.0/pp-doclayout-s.onnx",
+      "bytes": 4914918,
+      "sha256": "c2336493a0a13cd9b9b457ca68aea370b327c362a4a7da4917c2bba96029bceb"
+    },
+    {
+      "file": "layout-config.json",
+      "source": "https://huggingface.co/PaddlePaddle/PP-DocLayout-S/resolve/main/config.json",
+      "bytes": 4715,
+      "sha256": "45f5757daf01694c4adba0eba7ff2854caf011f02c91bdbd2ef6eb06d7a0f488"
+    }
+  ],
+  "purpose": "local formula recognition and layout detection",
+  "imageUpload": false,
+  "strategy": "detect layout; preserve complex formulas as ink cutouts; review source instead of guessing"
+}

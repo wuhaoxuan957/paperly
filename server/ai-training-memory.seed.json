@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "trainedAt": "2026-12-07T00:35:23.434Z",
+  "trainedBy": "deepseek-flash",
+  "sampleCount": 20,
+  "penPhysics": {
+    "baselineRestRatioFromBottom": 0.12,
+    "cjkBodyHeightRatioOfBand": 0.66,
+    "lowercaseHeightRatioOfBand": 0.44,
+    "strokeStartPoolBoost": 0.22,
+    "midStrokeDryFiberRatio": 0.16,
+    "opticalBlurSigmaAt1000px": 0.62,
+    "sameCharScaleVariance": 0.06,
+    "sameCharShearVariance": 0.05,
+    "wordClusterTightening": 0.88,
+    "clausePauseExtraGap": 0.35,
+    "slightRightUpwardTrendDeg": -1.2
+  },
+  "visualTraits": [
+    "字重随书写速度变化，快笔出现飞白与墨量降低，收笔处堆积墨池",
+    "同一字重复出现时，存在成对字形之间的比例与倾角微差，无机械复刻感",
+    "行末因避让纸张边缘出现压缩和上扬，行首起笔有顿笔或回锋的墨点",
+    "墨迹边缘有0.5-1px的毛边或轻微洇散，非矢量平滑边缘",
+    "横画右端常高于左端，形成1°-3°的右上升趋势，但行间与标题处存在手写对齐失配",
+    "标点与字距呈现呼吸式不规则：句中字距紧、分句/句号后间距放宽"
+  ],
+  "stationeryRules": [
+    {
+      "archetype": "university_dashed_pad",
+      "description": "高校信笺/实验报告纸（顶底双红线、实线与虚线交替、左侧装订线）",
+      "rowBoundaryRule": "仅以实线为行界，忽略行内居中的虚线导引线，字基线落在下实线上方约10%-14%处，左起笔严格避开左侧装订线"
+    },
+    {
+      "archetype": "standard_ruled_notebook",
+      "description": "普通横线作业本/软抄本",
+      "rowBoundaryRule": "以每条印刷横线为下行界，字基线压线但不上浮超过行高8%，行距偶尔被跳动笔迹轻微侵占，尤其在有减法/上下标时"
+    },
+    {
+      "archetype": "square_grid_paper",
+      "description": "方格作文纸/原稿纸",
+      "rowBoundaryRule": "汉字以外框格为准，占格约70%-78%，居中但不绝对居中，右边界与下边界允许2%-5%的超出/留白，标点占左下格"
+    }
+  ],
+  "paperCalibrationPriors": {
+    "university_dashed_pad": {
+      "ignoreDashedMidline": true,
+      "avoidLeftBindingLine": true,
+      "skipHeaderAboveTopDoubleRule": true,
+      "skipFooterBelowBottomDoubleRule": true,
+      "baselineFromLowerSolidRatio": 0.12
+    },
+    "standard_ruled_notebook": {
+      "ignoreDashedMidline": false,
+      "avoidLeftBindingLine": true,
+      "baselineFromLowerSolidRatio": 0.11
+    },
+    "square_grid_paper": {
+      "cellFillRatio": 0.74,
+      "punctuationCorner": "bottom-left"
+    }
+  },
+  "inkRealismPriors": {
+    "defaultRealPhotoCharcoalRGB": [
+      40,
+      38,
+      39
+    ],
+    "defaultRealPhotoBlueBlackRGB": [
+      38,
+      49,
+      68
+    ],
+    "lensBlurPer1000Px": 0.68,
+    "fiberDryBreakStrength": 0.18,
+    "nibStartPoolStrength": 0.24,
+    "redRuleSubsurfaceWarmth": 0.16,
+    "rightUpwardStrokeTiltRad": -0.021
+  },
+  "sdutReferenceCalibration": {
+    "paperArchetype": "山东理工大学信笺纸（顶底双红线+实线/虚线交替+左侧装订线）",
+    "hasDashedMidlines": true,
+    "solidWritingRows": 19,
+    "topDoubleRuleY": [
+      0.074,
+      0.095
+    ],
+    "bottomDoubleRuleY": [
+      0.905,
+      0.928
+    ],
+    "leftWritingX": [
+      0.092,
+      0.052
+    ],
+    "rightWritingX": [
+      0.915,
+      0.958
+    ],
+    "inkDiagnosis": [
+      "黑字为后期合成，未采用纸张透光/漫反射，缺少环境光衰减与阴影，边缘出现不自然锐利/过黑",
+      "笔画基线未随透视倾斜：顶部行更靠右下沉，底部行更靠左，导致整体视觉未对齐",
+      "字重与背景对比度过高，未与红色横线做色彩/纹理融合，像直接叠在照片上",
+      "缺少轻微镜头柔化与纸张纹理扰动，黑字颗粒与纸面颗粒不匹配"
+    ],
+    "recommendedInkRGB": [
+      42,
+      40,
+      41
+    ],
+    "cameraBlurPx": 0.72
+  },
+  "exemplars": [
+    {
+      "id": "sample_1",
+      "paperType": "grid",
+      "inkTone": "carbon_black",
+      "alignmentKey": "每个生字与拼音严格居中于方格，四字词组横排占格均匀",
+      "realismKey": "笔尖起笔处有轻微墨点堆积，横画末端因抬笔过快出现纤维干断"
+    },
+    {
+      "id": "sample_2",
+      "paperType": "grid",
+      "inkTone": "carbon_black",
+      "alignmentKey": "拼音位于四线三格上两格，汉字压格线书写",
+      "realismKey": "整体字迹偏小，笔画细瘦，墨色均匀无洇散"
+    },
+    {
+      "id": "sample_3",
+      "paperType": "grid",
+      "inkTone": "warm_charcoal",
+      "alignmentKey": "纸张左侧有铅笔及橡皮遮挡，字迹沿方格横向排列",
+      "realismKey": "网格线可见轻微弯曲，字迹墨色偏暖灰，有一定透墨感"
+    },
+    {
+      "id": "sample_4",
+      "paperType": "university_dashed",
+      "inkTone": "blue_black",
+      "alignmentKey": "公式与文字混排，忽略页面上下双实线，在中间虚线区间书写",
+      "realismKey": "钢笔书写，笔画边缘有轻微毛刺，数字及符号有连笔"
+    },
+    {
+      "id": "sample_5",
+      "paperType": "university_dashed",
+      "inkTone": "blue_black",
+      "alignmentKey": "内容紧贴左侧装订线边缘，行间距紧凑",
+      "realismKey": "左侧有红/蓝垂直装订边线，墨迹在转折处有积墨"
+    },
+    {
+      "id": "sample_6",
+      "paperType": "university_dashed",
+      "inkTone": "blue_black",
+      "alignmentKey": "数学推导公式，基线位于下方实线上方，字迹行距随书写内容有所波动",
+      "realismKey": "大量涂改与划除痕迹，笔尖在快速运笔时出现明显飞白"
+    },
+    {
+      "id": "sample_7",
+      "paperType": "university_dashed",
+      "inkTone": "blue_black",
+      "alignmentKey": "段落首行缩进，文字对齐左侧装订线，底部表格压缩在行线内",
+      "realismKey": "书写用力均匀，蓝色墨水在纸张纤维上有轻微洇散"
+    },
+    {
+      "id": "sample_8",
+      "paperType": "university_dashed",
+      "inkTone": "blue_black",
+      "alignmentKey": "段落文本对齐，表格框线由手工绘制，未完全对齐印刷横线",
+      "realismKey": "手工绘制的表格线存在明显粗细不均和断续现象"
+    },
+    {
+      "id": "sample_9",
+      "paperType": "ruled",
+      "inkTone": "warm_charcoal",
+      "alignmentKey": "标题居中，正文按横线基线书写，段落分明",
+      "realismKey": "黑色中性笔书写，字距较宽，部分汉字笔画有轻微上倾"
+    },
+    {
+      "id": "sample_10",
+      "paperType": "ruled",
+      "inkTone": "carbon_black",
+      "alignmentKey": "文章段落首行均空两格，字迹沿横线书写，有拼音标注辅助",
+      "realismKey": "字迹工整，墨色浓郁，笔画交叉处有厚重感"
+    },
+    {
+      "id": "sample_11",
+      "paperType": "ruled",
+      "inkTone": "carbon_black",
+      "alignmentKey": "行文较密，个别字迹略压印刷横线，保持基本对齐",
+      "realismKey": "字迹微小，部分笔画由于行笔快出现游丝"
+    },
+    {
+      "id": "sample_12",
+      "paperType": "ruled",
+      "inkTone": "carbon_black",
+      "alignmentKey": "段落排版紧凑，标点符号占据独立空间",
+      "realismKey": "墨迹表现稳定，字迹笔画粗细变化不明显，属于常规书写力度"
+    }
+  ]
+}

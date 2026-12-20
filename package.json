@@ -1,0 +1,23 @@
+{
+  "name": "paperly",
+  "version": "1.0.0",
+  "description": "纸间 · Paperly — 免费的手写稿生成器：把文字写成手写的样子，支持 PDF / PNG / JPG / ZIP 导出。",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://zhijiannb.cn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuhaoxuan957/paperly.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wuhaoxuan957/paperly/issues"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/node-server.mjs",
+    "test": "node --test",
+    "fetch:model": "node scripts/fetch-model-assets.mjs"
+  }
+}

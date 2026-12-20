@@ -1,0 +1,6 @@
+PaddleOCR.js SDK 0.4.2 and PP-OCRv5 models: PaddlePaddle Authors, Apache-2.0.
+https://github.com/PaddlePaddle/PaddleOCR
+ONNX Runtime Web 1.24.3: Microsoft Corporation, MIT.
+https://github.com/microsoft/onnxruntime
+The unmodified official worker embeds OpenCV.js, js-yaml and clipper-lib; their upstream notices are retained in the worker.
+Input images are processed locally; these files make no external image-recognition calls.

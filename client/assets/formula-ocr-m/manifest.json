@@ -1,0 +1,14 @@
+{
+  "model": "PP-FormulaNet_plus-M",
+  "source": "https://huggingface.co/opendatalab/MinerU-4_models_onnx/tree/main/MFR/pp_formulanet_plus_m",
+  "files": {
+    "model.onnx": {
+      "bytes": 591263297,
+      "sha256": "20a32595c2b30282dcd069e6295e9fad96115697beb66acb9b681b814006d193"
+    },
+    "tokenizer.json": {
+      "bytes": 1389396,
+      "sha256": "edeb0dfa847e1d4e6e1e63a1d985987b799977e436549eb5309102b50934f823"
+    }
+  }
+}

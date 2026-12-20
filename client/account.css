@@ -1,0 +1,7 @@
+.modal-note{font-size:12px;line-height:1.9;color:#778571;margin:6px 0 15px}
+.modal-note strong{color:#36513f;font-weight:600}
+.account-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid #e4eadf;border-radius:10px;background:#f8faf5;margin:14px 0;font-size:12px;line-height:1.7;color:#5c6c5f;flex-wrap:wrap}
+.account-summary strong{color:#2f4a3c}
+.account-actions{display:grid;gap:9px;margin:14px 0}
+.account-actions .button,.modal .account-admin-link{width:100%}
+.account-admin-link{display:inline-flex;margin-bottom:9px}
